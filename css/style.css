@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.header {
+    width: 100vw;
+    height: 15vh;
+    font-size: 2.3em;
+    background-color: #2a2d2b;
+    color: rgb(250, 255, 248);
+    display: grid;
+    align-items: center;
+}
+
+h1 {
+    font-size: 1.5em;
+    padding: .3em; 
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+
+.nav {
+    width: 100vw;   
+    height: 8vh;        
+    text-align: center;
+    background-color: #7c171b;
+    color: white;
+    font-size: 1em;
+}
+
+.nav a{
+    
+    font-size: 1.3em;
+    color: white;
+}
+
+ul{
+    margin-left: 1vw;
+    padding-top: .4em;
+}
+
+ul li{
+    float: left;
+    list-style: none;
+    margin-left: 2em;
+}
+
+ul li a {
+    font-size: 1.6em;
+    text-decoration: none;
+    color: white;
+}
+
+ul li a:hover {
+    color: rgb(109, 255, 87);
+}
+
+.artists {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 3em;
+    justify-items: end;
+    align-items: baseline;
+    align-content: center;
+}
+
+
+.login  {
+    padding: 0.8em;
+    display: grid;
+    justify-items: end;
+}
+.content{
+    width: 100vw;
+    height: auto;
+    padding: 3em;
+    display: grid;
+    justify-items: center;
+
+}  
+
+.h2 {
+    font-size: 1em;
+}
+
+.content2 {
+    width: 100vw;
+    height: 80vh;
+    padding: 3em;
+    display: grid;
+}  
+
+.generalintro{
+    display: grid;
+    align-items: center;
+    font-size: 1.2em;
+    display: grid;
+    padding: 2em;
+}
+
+p{
+    
+    font-size: 1.3em;
+}
+
+strong {
+    font-size: 1.4em;
+}
+
+
+.img {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+
+.footer {
+    width: 100vw;
+    height: 10vh;
+    background-color: #2a2d2b;
+    color: white;
+    display: grid;
+    align-content: center;
+    align-items: center;
+    justify-items: center;
+}
+
+.list {
+    width: 70vw;
+    height: auto;
+    background: #c2d2bf;
+    padding: 1em;
+    border-radius: 15px;
+    float: left;
+    margin: 2vh 1vw;
+    border: 1px solid #C1272D;
+}
+
+
+.films {
+    width: 80vw;
+    height: auto;
+    background: #e95459;
+    padding: 1em;
+    border-radius: 13px;
+    float: left;
+    margin: 2vh 1vw;
+    border: 1px solid rgb(57, 28, 28);
+    color: rgb(255, 255, 255);
+}
